@@ -161,9 +161,9 @@ body {
   text-transform: uppercase;
   line-height: 0.8;
   text-align: center;
-  z-index: -1;
   display: flex;
   justify-content: center;
+  z-index: -1;
 }
 #section1 .sec2_ani1_c {
   font-family: "pretendard";
@@ -173,11 +173,11 @@ body {
   text-transform: uppercase;
   line-height: 0.8;
   text-align: center;
-  z-index: -3;
   -webkit-text-stroke: 0.2vw #000;
   color: rgba(255, 255, 255, 0);
   display: flex;
   justify-content: center;
+  z-index: -3;
 }
 #section1 .sec2_ani1_b {
   font-family: "pretendard";
