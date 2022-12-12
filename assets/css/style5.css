@@ -8,7 +8,6 @@
 }
 
 body {
-  height: 100000px;
   overscroll-behavior: none;
 }
 
@@ -23,7 +22,7 @@ body {
   text-align: center;
   line-height: 50px;
   color: #fff;
-  z-index: 10000;
+  z-index: 100000;
 }
 
 /* fixed */
@@ -52,7 +51,6 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  z-index: 10000;
   color: #fff;
   font-family: "LINESeedKR-Bd";
   text-transform: uppercase;
@@ -78,11 +76,11 @@ body {
 }
 #section1 .sec3 {
   background: #629460;
-  height: 6000px;
+  height: 7000px;
 }
 #section1 .sec4 {
   background: #bdc1b6;
-  height: 10000px;
+  height: 100000px;
 }
 #section1 .sec1_ani1 {
   width: 98%;
@@ -273,10 +271,11 @@ body {
   color: #2d4b37;
   text-transform: uppercase;
   text-align: center;
+  z-index: 0;
 }
 
 #section2 .sec2_ani_1 {
-  font-size: 3vw;
+  font-size: 4.5vw;
   font-family: "pretendard";
   font-weight: 900;
   text-transform: uppercase;
@@ -300,6 +299,10 @@ body {
 #section2 .sec2_ani4 {
   border: 0.5vw solid rgba(155, 217, 166, 0.506);
   background: url(../img/phpproject.jpg);
+}
+#section2 .sec2_ani5 {
+  border: 0.5vw solid rgba(155, 217, 166, 0.506);
+  background: url(../img/vueapi.jpg);
 }
 
 #section2 .sec2_ani_2 {
@@ -434,11 +437,10 @@ body {
 /* #section4 */
 #section4 .sec1 {
   background: #d7d2ce;
-  /* background: #629460; */
   width: 200vw;
   height: 100vh;
 }
-#section4 .sec1_ani1 {
+/* #section4 .sec1_ani1 {
   font-family: "pretendard";
   font-weight: 900;
   color: #000;
@@ -446,8 +448,8 @@ body {
   line-height: 0.85;
   font-size: 13vw;
   text-transform: uppercase;
-}
-#section4 .sec1_ani1_t {
+} */
+/* #section4 .sec1_ani1_t {
   font-family: "pretendard";
   font-weight: 900;
   color: #3a6440;
@@ -465,91 +467,191 @@ body {
   text-transform: uppercase;
   -webkit-text-stroke: 0.2vw #3a6440;
   color: rgba(255, 255, 255, 0);
+} */
+
+/* #section5 */
+#section5 .sec1_ani1 {
+  font-family: "pretendard";
+  font-weight: 900;
+  color: #3a6440;
+  text-align: center;
+  line-height: 0.85;
+  font-size: 13vw;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: center;
 }
-#section4 .sec1_ani2 {
-  background: url(../img/reactapi.jpg);
+#section5 .sec1_ani2 {
+  font-family: "pretendard";
+  font-weight: 900;
+  text-align: center;
+  line-height: 0.85;
+  font-size: 13vw;
+  text-transform: uppercase;
+  -webkit-text-stroke: 0.2vw #3a6440;
+  color: rgba(255, 255, 255, 0);
+  display: flex;
+  justify-content: center;
+}
+#section5 .sec1-img1 {
+  background: url(../img/Mockup-reactapi.jpg) no-repeat center center;
+  width: 10vw;
+  height: 10vh;
   background-size: cover;
-  background-position: center center;
+  bottom: 0;
+  right: 0;
+  left: auto;
+  top: auto;
+  transform: translate(0, 0);
 }
-#section4 .sec1_ani3 {
-  background: url(../img/Mockup-reactyoutube.jpg);
+#section5 .sec1-img2 {
+  background: url(../img/Mockup-reactapi.jpg) no-repeat center center;
+  width: 100vw;
+  height: 100vh;
   background-size: cover;
-  background-position: center center;
-  width: 22vw;
-  height: 22vw;
+  left: 0;
+  top: 0;
+  right: auto;
+  bottom: auto;
+  transform: translate(0, 0);
 }
-#section4 .sec1_ani4 {
-  background: url(../img/Mockup-reactproject.jpg);
+#section5 .sec2-img1 {
+  background: url(../img/Mockup-reactyoutube.jpg) no-repeat center center;
+  width: 10vw;
+  height: 10vh;
   background-size: cover;
-  background-position: center center;
-  width: 22vw;
-  height: 22vw;
+  bottom: 0;
+  right: 0;
+  left: auto;
+  top: auto;
+  transform: translate(0, 0);
 }
-#section4 .sec1_ani5 {
-  background: url(../img/vueapi.jpg);
+#section5 .sec2-img2 {
+  background: url(../img/Mockup-reactyoutube.jpg) no-repeat center center;
+  width: 100vw;
+  height: 100vh;
   background-size: cover;
-  background-position: center center;
-  width: 22vw;
-  height: 22vw;
+  left: 0;
+  top: 0;
+  right: auto;
+  bottom: auto;
+  transform: translate(0, 0);
 }
-#section4 .sec2_ani1 {
+#section5 .sec3-img1 {
+  background: url(../img/Mockup-reactproject.jpg) no-repeat center center;
+  width: 10vw;
+  height: 10vh;
+  background-size: cover;
+  bottom: 0;
+  right: 0;
+  left: auto;
+  top: auto;
+  transform: translate(0, 0);
+}
+#section5 .sec3-img2 {
+  background: url(../img/Mockup-reactproject.jpg) no-repeat center center;
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  left: 0;
+  top: 0;
+  right: auto;
+  bottom: auto;
+  transform: translate(0, 0);
+}
+
+#section5 .sec2_ani1 {
   width: 98%;
   height: 98vh;
-  background: url(../img/gameEffect.jpg);
+  background: url(../img/gameEffect-f.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
   z-index: 6;
 }
 
-#section4 .sec2_ani2 {
+#section5 .sec2_ani2 {
   font-family: "pretendard";
   font-weight: 900;
   color: #7c936c;
   text-align: center;
-  line-height: 1.3;
+  line-height: 1;
   font-size: 13vw;
   z-index: 7;
   text-transform: uppercase;
 }
 
-#section4 .sec2_ani3 {
-  width: 98%;
+#section5 .sec2_ani3 {
+  width: 98vh;
   height: 98vh;
-  background: url(../img/quizEffect.jpg);
+  background: url(../img/quizEffect-f.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
 }
-#section4 .sec2_ani4 {
-  width: 98%;
+#section5 .sec2_ani4 {
+  width: 98vh;
   height: 98vh;
-  background: url(../img/searchEffect.jpg);
+  background: url(../img/searchEffect-f.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
 }
-#section4 .sec2_ani5 {
-  width: 98%;
+#section5 .sec2_ani5 {
+  width: 98vh;
   height: 98vh;
-  background: url(../img/mouseEffect.jpg);
+  background: url(../img/mouseEffect-f.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
 }
-#section4 .sec2_ani6 {
-  width: 98%;
+#section5 .sec2_ani6 {
+  width: 98vh;
   height: 98vh;
-  background: url(../img/sliderEffect.jpg);
+  background: url(../img/sliderEffect-f.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
 }
-#section4 .sec2_ani7 {
-  width: 98%;
+#section5 .sec2_ani7 {
+  width: 98vh;
   height: 98vh;
-  background: url(../img/parallaxEffect.jpg);
+  background: url(../img/parallaxEffect-f.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
+}
+.sec2_text {
+  font-family: "pretendard";
+  font-weight: 900;
+  color: rgb(160, 193, 140);
+  text-align: center;
+  font-size: 8vw;
+  text-transform: uppercase;
+  z-index: 10;
+}
+#section5 .sec2_text_1 {
+  color: #fff;
+  font-size: 1vw;
+  font-family: "nanumsquare";
+  font-weight: 500;
+  background: rgba(51, 61, 52, 0.253);
+  backdrop-filter: blur(10px);
+  padding: 1vw;
+  text-transform: uppercase;
+  z-index: 10;
+  width: 30vw;
+}
+#section5 .sec2_text_1 button {
+  cursor: pointer;
+  margin-top: 1vw;
+  padding: 0.3vw;
+  border: 0.1vw solid #fff;
+  background: rgb(107, 145, 98);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  width: 4.5vw;
+  font-size: 0.85vw;
+  color: #fff;
+  border-radius: 50px;
 }
