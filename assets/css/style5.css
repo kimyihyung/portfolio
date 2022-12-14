@@ -542,11 +542,16 @@ body {
 #section5 .sec2_ani1 {
   width: 98%;
   height: 98vh;
+  z-index: 6;
+}
+#section5 .sec2_ani1_1 {
+  width: 100%;
+  height: 100%;
   background: url(../img/gameEffect.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
-  z-index: 6;
+  filter: blur(0.8px) brightness(70%);
 }
 
 #section5 .sec2_ani2 {
@@ -560,49 +565,81 @@ body {
 }
 
 #section5 .sec2_ani3 {
-  width: 98vh;
+  width: 98%;
   height: 98vh;
+  z-index: 6;
+}
+#section5 .sec2_ani3_1 {
+  width: 100%;
+  height: 100%;
   background: url(../img/quizEffect.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
+  filter: blur(0.8px) brightness(70%);
 }
+/*  */
 #section5 .sec2_ani4 {
-  width: 98vh;
+  width: 98%;
   height: 98vh;
+  z-index: 6;
+}
+#section5 .sec2_ani4_1 {
+  width: 100%;
+  height: 100%;
   background: url(../img/searchEffect.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
+  filter: blur(0.8px) brightness(70%);
 }
 #section5 .sec2_ani5 {
-  width: 98vh;
+  width: 98%;
   height: 98vh;
+  z-index: 6;
+}
+#section5 .sec2_ani5_1 {
+  width: 100%;
+  height: 100%;
   background: url(../img/mouseEffect.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
+  filter: blur(0.8px) brightness(70%);
 }
 #section5 .sec2_ani6 {
-  width: 98vh;
+  width: 98%;
   height: 98vh;
+  z-index: 6;
+}
+#section5 .sec2_ani6_1 {
+  width: 100%;
+  height: 100%;
   background: url(../img/sliderEffect.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
+  filter: blur(0.8px) brightness(70%);
 }
 #section5 .sec2_ani7 {
-  width: 98vh;
+  width: 98%;
   height: 98vh;
+  z-index: 6;
+}
+#section5 .sec2_ani7_1 {
+  width: 100%;
+  height: 100%;
   background: url(../img/parallaxEffect.jpg);
   background-size: cover;
   background-position: center center;
   background-repeat: repeat;
+  filter: blur(0.8px) brightness(70%);
 }
+
 .sec2_text {
   font-family: "pretendard";
   font-weight: 900;
-  color: rgb(160, 193, 140);
+  color: #fff;
   text-align: center;
   font-size: 8vw;
   text-transform: uppercase;
@@ -613,7 +650,7 @@ body {
   font-size: 1.2vw;
   font-family: "nanumsquare";
   font-weight: 500;
-  background: rgba(233, 239, 234, 0.253);
+  background: rgba(233, 239, 234, 0.549);
   backdrop-filter: blur(10px);
   padding: 1vw;
   text-transform: uppercase;
@@ -627,13 +664,14 @@ body {
   margin-top: 1vw;
   padding: 0.3vw;
   border: 0.1vw solid #000;
-  background: rgb(183, 221, 174);
+  background: rgb(204, 221, 201);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
   width: 4.5vw;
   font-size: 0.85vw;
   color: #000;
   border-radius: 3.47vw;
+  margin: 1vw 0.5vw 0 0.5vw;
 }
 .img_text_t {
   font-family: "pretendard";
