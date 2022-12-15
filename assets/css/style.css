@@ -32,15 +32,6 @@ body {
   top: 50%;
   transform: translate(-50%, -50%);
 }
-.fixed_s {
-  position: fixed;
-  display: flex;
-  left: 0;
-  top: 15%;
-}
-.fixed_l {
-  position: fixed;
-}
 
 /* header */
 #header {
@@ -63,32 +54,34 @@ body {
   z-index: 100;
 }
 
-/* section1 */
+/* section background */
 #section1 {
   height: 4000px;
 }
-
 #section1 .sec1 {
   background: #786655;
   height: 4000px;
 }
-#section1 .sec2 {
+#section2 .sec1 {
   height: 5000px;
   background: #93906c;
 }
-#section1 .sec3 {
+#section2 .sec2 {
   background: #629460;
   height: 8000px;
 }
-#section1 .sec4 {
+#section3 {
   background: #bdc1b6;
   height: 30000px;
 }
-#section1 .sec5 {
+#section6 {
   background: #3c4236;
   height: 3000px;
 }
 
+/* section1 */
+
+/* scroll 텍스트 */
 #section1 .sec1_text {
   font-family: "pretendard";
   font-weight: 900;
@@ -98,14 +91,18 @@ body {
   line-height: 1;
   text-align: center;
 }
-#section1 .sec1_ani1 {
+
+/* 식물 이미지 커버 */
+#section1 .sec1_image {
   width: 98%;
   height: 96vh;
   background-image: url(../img/forest.jpg);
   background-size: cover;
   filter: saturate(10%);
 }
-#section1 .sec1_ani2 {
+
+/* main title */
+#section1 .main_title {
   font-family: "pretendard";
   font-weight: 900;
   font-size: 12vw;
@@ -115,59 +112,17 @@ body {
   text-align: center;
   opacity: 0;
 }
-#section1 .sec1_ani2_c {
+#section1 .main_title_down {
   display: flex;
   justify-content: center;
 }
-#section1 .sec1_ani2 > div {
+#section1 .main_title > div {
   padding: 10px;
   margin: 5px 0;
 }
-#section1 .sec1_ani3 {
-  background: url(../img/my_img-min.jpg);
-  background-size: cover;
-  background-position: center center;
-  width: 30.8vh;
-  height: 39.8vh;
-  transform: translate(-50%, -50%);
-}
-#section1 .sec1_ani3_1 {
-  background: #000;
-  background-size: cover;
-  background-position: center center;
-  width: 80.8vw;
-  height: 83.8vh;
-  transform: translate(-50%, -50%);
-}
-#section1 .sec1_ani4 {
-  font-size: 10vw;
-  font-family: "pretendard";
-  font-weight: 900;
-  text-transform: uppercase;
-  color: #629460;
-}
-#section1 .sec1_ani5 {
-  color: #fff;
-  width: 132vh;
-  font-size: 1.8vw;
-  font-family: "nanumsquare";
-  font-weight: 500;
-  text-align: center;
-  z-index: 1;
-}
-#section1 .sec1_ani5_1 {
-  width: 132vh;
-  position: fixed;
-  left: 50%;
-}
-#section1 .sec1_ani6 {
-  font-size: 10vw;
-  font-family: "pretendard";
-  font-weight: 900;
-  text-transform: uppercase;
-  color: #93906c;
-}
-#section1 .sec2_ani1_t {
+
+/* attention */
+#section1 .attention_t {
   font-family: "pretendard";
   font-weight: 900;
   font-size: 10vw;
@@ -181,7 +136,7 @@ body {
   justify-content: center;
   z-index: -1;
 }
-#section1 .sec2_ani1_c {
+#section1 .attention_c {
   font-family: "pretendard";
   font-weight: 900;
   font-size: 10vw;
@@ -193,7 +148,7 @@ body {
   justify-content: center;
   z-index: -3;
 }
-#section1 .sec2_ani1_b {
+#section1 .attention_b {
   font-family: "pretendard";
   font-weight: 900;
   font-size: 10vw;
@@ -207,28 +162,19 @@ body {
   justify-content: center;
   z-index: -2;
 }
-#section1 .sec2_ani2 {
-  font-family: "pretendard";
-  font-weight: 900;
-  font-size: 12vw;
-  color: #fff;
-  text-transform: uppercase;
-  line-height: 0.8;
-  text-align: center;
-  opacity: 0;
-}
+
+/* 블러 박스 */
 #section1 .sec2-box {
   width: 100%;
   height: 100vh;
   background: rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(7px);
 }
-.sec2-img1 {
-}
+
+/* 프로필 이미지 */
 .sec2-img1-wrap {
   width: 20vw;
   height: 20vw;
-  /* background: #000; */
   padding: 10px;
 }
 .sec2-img1-wrap div {
@@ -255,14 +201,16 @@ body {
 .sec2-img1-wrap div.i5 {
   transform: translate(0vw, -15vw);
 }
-#section1 .sec2_ani1 {
+
+/* about */
+#section1 .about {
   width: 100vw;
   font-size: 2.5vw;
   color: #fff;
   text-align: center;
   font-family: "nanumsquare";
 }
-#section1 .sec2_ani1_1 {
+#section1 .about_down {
   width: 71vw;
   position: fixed;
   left: 50%;
@@ -462,7 +410,7 @@ body {
 }
 
 /* #section5 */
-#section5 .sec1_ani1 {
+#section5 .react_bom {
   font-family: "pretendard";
   font-weight: 900;
   color: #3a6440;
@@ -473,7 +421,7 @@ body {
   display: flex;
   justify-content: center;
 }
-#section5 .sec1_ani2 {
+#section5 .react_top {
   font-family: "pretendard";
   font-weight: 900;
   text-align: center;
@@ -791,12 +739,13 @@ body {
 
 /* 반응형 */
 @media (max-width: 480px) {
-  #section1 .sec2_ani1_1 {
-    width: 100vh;
-  }
-  #section1 .sec2_ani1 {
+  #section1 .about {
     font-size: 4vw;
   }
+  #section1 .about_down {
+    width: 100vh;
+  }
+
   .sec2-img1-wrap {
     width: 30vw;
     height: 30vw;
@@ -883,10 +832,10 @@ body {
   .ani1_La {
     font-size: 5vw;
   }
-  #section5 .sec1_ani1 {
+  #section5 .react_bom {
     font-size: 15vw;
   }
-  #section5 .sec1_ani2 {
+  #section5 .react_top {
     font-size: 15vw;
   }
   .img_text_t {
