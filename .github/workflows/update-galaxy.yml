@@ -6,8 +6,9 @@ name: Update galaxy data
 on:
   schedule:
     # GitHub 의 cron 은 UTC 기준이다 (KST = UTC+9).
-    - cron: '30 0 * * *' # KST 09:30 — 아침 발행(06:00 기록노트 · 07:00/08:00 EB_note) 이후
-    - cron: '30 12 * * *' # KST 21:30 — 저녁 발행(18:30)과 티스토리 야간 발행 이후
+    # F3466(12-12 형 지시): 자동 게시·커밋은 KST 22:30~06:30 창 안에서만. 구 KST 09:30·21:30(UTC 30 0 / 30 12)
+    - cron: '0 14 * * *' # KST 23:00
+    - cron: '0 21 * * *' # KST 06:00
   workflow_dispatch: {}
 
 permissions:
